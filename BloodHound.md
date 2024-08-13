@@ -1,5 +1,3 @@
-# BloodHound Security Tool
-
 ## Overview
 **BloodHound** is a powerful security tool used for mapping and analyzing Active Directory (AD) relationships and permissions. It is widely used by penetration testers and red teams to discover attack paths within a Windows domain environment. BloodHound helps security professionals understand how an attacker could escalate privileges and move laterally through a network by exploiting trust relationships, misconfigurations, and inherited permissions.
 
