@@ -3,8 +3,11 @@
 
 ## Install Instructions
 ### Windows
+#### Download
 ### Linux
+#### Download
 ### MacOS
+#### Download
 
 
 # Data Collections
