@@ -13,8 +13,6 @@ Certify is a C# tool to enumerate and abuse misconfigurations in Active Director
   - [Compile Instructions](#compile-instructions)
     - [Sidenote: Running Certify Through PowerShell](#sidenote-running-certify-through-powershell)
       - [Sidenote Sidenote: Running Certify Over PSRemoting](#sidenote-sidenote-running-certify-over-psremoting)
-  - [Reflections](#reflections)
-  - [Acknowledgments](#acknowledgments)
 
 
 ## Usage
