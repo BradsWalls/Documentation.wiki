@@ -102,11 +102,11 @@ Finally, the GUI will query for all users that belong to any Domain Admins group
 # The Graph
 As much of the screen real estate as possible is dedicated to the graph rendering area - where BloodHound displays nodes and the relationships between them. You can move nodes around, highlight paths by mousing over a node involved in a path, and click on nodes to see more information about those nodes. You can also right click nodes and perform several actions against those nodes:
 
-* Set as Starting Node: Set this node as the starting point in the pathfinding tool. Click this and you will see this node’s name in the search bar, then you can select another node to target after clicking the pathfinding button.
-* Set as Ending Node: Set this node as the target node in the pathfinding tool.
-* Shortest Paths to Here: This will perform a query to find all shortest paths from any arbitrary node in the database to this node. This may cause a very long query time in neo4j and an even longer render time in the BloodHound GUI.
-* Shortest Paths to Here from Owned: Find attack paths to this node from any node you have marked as owned.
-* Edit Node: This brings up the node editing modal, where you can edit current properties on the node or even add your own custom properties to the node.
-* Mark Group as Owned: This will internally set the node as owned in the neo4j database, which you can then use in conjunction with other queries such as “Shortest paths to here from Owned”
-* Mark/Unmark Group as High Value: Some nodes are marked as “high value” by default, such as the domain admins group and enterprise admin group. This can then be used with other queries such as “shortest paths to high value assets”
-* Delete Node: Deletes the node from the neo4j database
+* **Set as Starting Node:** Set this node as the starting point in the pathfinding tool. Click this and you will see this node’s name in the search bar, then you can select another node to target after clicking the pathfinding button.
+* **Set as Ending Node:** Set this node as the target node in the pathfinding tool.
+* **Shortest Paths to Here:** This will perform a query to find all shortest paths from any arbitrary node in the database to this node. This may cause a very long query time in neo4j and an even longer render time in the BloodHound GUI.
+* **Shortest Paths to Here from Owned:** Find attack paths to this node from any node you have marked as owned.
+* **Edit Node:** This brings up the node editing modal, where you can edit current properties on the node or even add your own custom properties to the node.
+* **Mark Group as Owned:** This will internally set the node as owned in the neo4j database, which you can then use in conjunction with other queries such as “Shortest paths to here from Owned”
+* **Mark/Unmark Group as High Value:** Some nodes are marked as “high value” by default, such as the domain admins group and enterprise admin group. This can then be used with other queries such as “shortest paths to high value assets”
+* **Delete Node:** Deletes the node from the neo4j database
