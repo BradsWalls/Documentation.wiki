@@ -37,3 +37,10 @@ The BloodHound GUI is where the vast majority of your data analysis will happen.
 # Authentication
 When you open the BloodHound GUI for the first time, you will see an authentication prompt:
 ![BloodHound Auth](https://bloodhound.readthedocs.io/en/latest/_images/bloodhound-logon.png)
+
+# Example Dataset
+Connect to the example hosted database:
+
+* DBurl: bolt://206.189.85.93:7687
+* DBusername: neo4j
+* DBpassword: BloodHound
