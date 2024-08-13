@@ -39,8 +39,20 @@ When you open the BloodHound GUI for the first time, you will see an authenticat
 ![BloodHound Auth](https://bloodhound.readthedocs.io/en/latest/_images/bloodhound-logon.png)
 
 # Example Dataset
-Connect to the example hosted database:
+If you don't have access to an environment where you can get the data you can connect to the example hosted database:
 
 * DBurl: bolt://206.189.85.93:7687
 * DBusername: neo4j
 * DBpassword: BloodHound
+
+
+Under normal circumstances:
+The “Database URL” is the IP address and port where your neo4j database is running, and should be formatted as bolt://ip:7687/
+
+The DB Username is the username for the neo4j database. The default username for a neo4j database is neo4j.
+
+The DB Password is the password for the neo4j database. The default password for a neo4j database is neo4j. The password for the example database is BloodHound.
+
+Click “Login”, and the GUI will attempt to authenticate to neo4j with the information you provided.
+
+You can optionally click “Save Password” to automatically log in next time with the same info.
