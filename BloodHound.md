@@ -10,9 +10,11 @@ OS-specific instructions: [Windows](https://bloodhound.readthedocs.io/en/latest/
 
 BloodHound is a data analysis tool and needs data to be useful. There are two officially supported data collection tools for BloodHound: SharpHound and AzureHound. Download AzureHound and/or SharpHound to collect your first data set. From a domain-joined system in your target Active Directory environnment, collecting your first dataset is quite simple:
 
+## Sharphound
 C:\> SharpHound.exe
 Collecting your first data set with AzureHound:
 
+## AzureHound
 PS C:\> Import-Module Az
 PS C:\> Import-Module AzureADPreview
 PS C:\> Connect-AzureAD
