@@ -1,3 +1,40 @@
+# BloodHound Security Tool
+
+## Overview
+**BloodHound** is a powerful security tool used for mapping and analyzing Active Directory (AD) relationships and permissions. It is widely used by penetration testers and red teams to discover attack paths within a Windows domain environment. BloodHound helps security professionals understand how an attacker could escalate privileges and move laterally through a network by exploiting trust relationships, misconfigurations, and inherited permissions.
+
+## Key Features
+- **Graph-Based Analysis**: BloodHound uses graph theory to map out relationships within an Active Directory environment. The tool can visualize complex trust relationships, which are often difficult to identify using traditional methods.
+- **Attack Path Discovery**: BloodHound identifies potential attack paths by analyzing user and group memberships, session data, ACLs (Access Control Lists), and other AD attributes.
+- **Query Capabilities**: Users can write and execute custom queries in BloodHound’s Neo4j database to search for specific security issues or to analyze specific relationships.
+- **Cross-Platform Compatibility**: BloodHound runs on multiple platforms, including Windows, Linux, and macOS.
+
+## Components
+- **Neo4j Database**: BloodHound stores all its data in a Neo4j graph database, allowing users to query and visualize the AD data effectively.
+- **Ingestors**: Data collection in BloodHound is performed by ingestors like SharpHound. These tools collect data from the domain and upload it to the Neo4j database for analysis.
+- **BloodHound Interface**: The graphical interface that allows users to interact with the data, visualize graphs, and run queries.
+
+## Common Use Cases
+- **Privilege Escalation**: Identifying paths that allow low-privileged users to escalate their privileges.
+- **Lateral Movement**: Discovering how an attacker can move from one compromised machine to another within a network.
+- **Security Posture Assessment**: Assessing the overall security posture of an Active Directory environment by identifying weak configurations and high-risk relationships.
+- **Blue Teaming**: Defenders can use BloodHound to understand and mitigate potential attack paths in their networks.
+
+## Installation and Usage
+BloodHound can be installed on any system that supports Node.js and Neo4j. Here’s a basic overview of the installation process:
+
+1. **Install Neo4j**: Download and install the Neo4j Community Edition.
+2. **Install BloodHound**: Clone the BloodHound repository from GitHub and install its dependencies.
+3. **Run SharpHound**: Use SharpHound to collect data from your Active Directory environment.
+4. **Analyze Data**: Import the collected data into BloodHound and start analyzing.
+
+## Example Query
+One of the common queries used in BloodHound is finding all users that have administrative rights over computers:
+
+```cypher
+MATCH (u:User)-[:AdminTo]->(c:Computer) RETURN u.name, c.name
+
+
 # Downloads
 #### Binary Downloads for Various Operating Systems at [Downloads](https://github.com/BloodHoundAD/BloodHound/releases)
 
@@ -61,5 +98,7 @@ You can optionally click “Save Password” to automatically log in next time w
 the BloodHound GUI will do three things:
 
 First, the GUI will perform a cypher query to ensure the graph schema has the appropriate indices and constraints. These operations prevent duplicate node creation and greatly speed up node lookup
+
 Second, the GUI will collect stats about the database and display those stats in the “Database Info” tab.
+
 Finally, the GUI will query for all users that belong to any Domain Admins group, then display those users and show how they belong to the Domain Admins group.
