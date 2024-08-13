@@ -118,4 +118,18 @@ In the top left of the GUI is the search bar. Start typing the name of a node, a
 
 You can also constrain your search to particular node types by prepending your search with the appropriate node label. For example, you can search for just groups with the word “Admin” in them with this search
 
-```group:Admin
+#Pathfinding
+One of the most powerful features of BloodHound is its ability to find attack paths between two given nodes, if an attack path exists. Within the search bar is the “pathfinding” button, which brings down a second text box where you can type in the name of a node you want to target.
+
+For example, if we wanted to find a path from the “Domain Users” group to the “Domain Admins” group, we can have Domain Users as the starting node and set the Target Node to Domain Admins
+
+# Upper Right Menu
+In the upper right are several menu items for you to interact with. From the top going down:
+
+* **Refresh:** Re-run the last query and display the results
+* **Export Graph:** Export the currently rendered graph in JSON format
+* **Import Graph:** Select a JSON formatted graph for the GUI to render
+* **Upload Data:** Select your SharpHound or AzureHound data to upload to neo4j
+* **Change Layout Type:** Switch between hierarchial or force directed layout
+* **Settings:** Configure node and edge display settings, as well as query debug mode, low detail mode, and dark mode here.
+* **About:** Displays author and version information
