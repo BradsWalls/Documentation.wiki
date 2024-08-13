@@ -5,7 +5,9 @@
 
 # Data Collections
 ## Sharphound
-https://github.com/BloodHoundAD/SharpHound/releases
+### Download
+[Sharphound Downloads](https://github.com/BloodHoundAD/SharpHound/releases)
+### Usage Instructions
 ## Azurehound
 ### Downloads
 
