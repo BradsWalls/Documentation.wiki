@@ -1,4 +1,4 @@
-![A dictionary definition of "snaffle".](./snaffler.png)
+![A dictionary definition of "snaffle".](https://github.com/Acuratus/Snaffler/blob/master/snaffler.png)
 
 ## What is it for? 
 
@@ -24,9 +24,7 @@ Actually it doesn't do any ML stuff, because doing that right would require trai
 
 Like this!
 
-<p align="center">
-  <img src="./snaffler_screenshot.png">
-</p>
+
 
 ## How do I use it?
 
