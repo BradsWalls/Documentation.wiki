@@ -91,7 +91,7 @@ Click “Login”, and the GUI will attempt to authenticate to neo4j with the in
 You can optionally click “Save Password” to automatically log in next time with the same info.
 
 # After successful authentication
-the BloodHound GUI will do three things:
+The BloodHound GUI will do three things:
 
 First, the GUI will perform a cypher query to ensure the graph schema has the appropriate indices and constraints. These operations prevent duplicate node creation and greatly speed up node lookup
 
