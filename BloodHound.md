@@ -133,3 +133,10 @@ In the upper right are several menu items for you to interact with. From the top
 * **Change Layout Type:** Switch between hierarchial or force directed layout
 * **Settings:** Configure node and edge display settings, as well as query debug mode, low detail mode, and dark mode here.
 * **About:** Displays author and version information
+
+# Edges
+Edges are part of the graph construct, and are represented as links that connect one node to another. “Domain Admins” and “Domain Users”, via the “MemberOf” edge, indicating this user belongs to both of those groups:
+
+The direction of the edge always indicates the direct of attack, or the direction of escalating privileges.
+
+
