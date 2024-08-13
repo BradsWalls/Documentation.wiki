@@ -24,7 +24,7 @@ Actually it doesn't do any ML stuff, because doing that right would require trai
 
 Like this!
 
-
+![LooksLike](https://github.com/Acuratus/Snaffler/blob/master/snaffler_screenshot.png)
 
 ## How do I use it?
 
@@ -78,9 +78,7 @@ The key incantations are:
 
 Hopefully this annotated example will help:
 
-<p align="center">
-  <img src="./log_key.png">
-</p>
+![LogExp](https://github.com/Acuratus/Snaffler/raw/master/log_key.png)
 
 This log entry should be read roughly from left to right as:
 
@@ -321,56 +319,3 @@ MatchContextBytes = 200
 ```
 
 You may notice that there are many items in here that you didn't pass arguments for. Those values are the default config items, some of which can only be edited easily in the source or via a config file, usually because it didn't seem worth it to add an argument for them.
-
-## This sucks, do you have plans to make it suck less?
-
-No it doesn't, you suck.
-
-Also, yes we do.
-
-We're also going to: 
- - Add parsing of archive files, ideally treating them as just another dir to walk through looking for goodies.
- - Keep refining the rules and regexen. **More words for the wordlists! `string[]`s for the `string` throne!**
-
-![A dumb joke about wordlists.](./WORDLISTS.png)
-
-## Who did you steal code from?
-
-The share enumeration bits were snaffled (see what I did there?) from SharpShares, which was written by the exceedingly useful Dwight Hohnstein. (https://github.com/djhohnstein/SharpShares/)
-Dwight's GitHub profile is like that amazing back aisle at a hardware store that has a whole bunch of tools that make you go "oh man I can't wait til I have an excuse to try this one for realsies..." and you should definitely check it out.
-
-While no code was taken (mainly cos it's Ruby lol) we did steal a bunch of nifty ideas from `plunder2` (http://joshstone.us/plunder2/)
-
-Wordlists were also curated from those found in some other similar-ish tools like trufflehog, shhgit, gitrobber, and graudit.
-
-
-## Is it OPSEC safe? (Whatever the hell that means)
-
-Pffft, no. It's noisy as fuck.
-
-Look let's put it this way... If it's the kind of environment where you'd feel confident running BloodHound in its default mode, then uhhh, yeah man... It's real stealthy.
-
-## I thought you used this thing on red team gigs?
-
-*sigh* 
-
-OK, I'll give you the real answer.
-
-In default mode, Snaffler looks an awful lot like SharpHound, in a lot of ways. It talks a bunch of LDAP to AD, then it goes out and tries to talk SMB to every Windows machine in the domain. This kind of behaviour is pretty much guaranteed to get you busted in an org that has their shit even slightly together.
-
-HOWEVER...
-
-Snaffler's more-targeted options (especially `-i`) are a *lot* less likely to trigger detections. 
-
-I am particularly fond of running `Snaffler.exe -s -i C:\` on a freshly compromised server or workstation, and I've not seen this behaviour get detected. 
-
-Yet.
-
-## How can I help or get help?
-
-If you want to discuss via Slack you can ping us (@l0ss or @Sh3r4) on the BloodHound Slack, joinable at https://bloodhoundgang.herokuapp.com/, or chat with a group of contributors in the #snaffler channel.
-
-You can also ping us on Twitter - @mikeloss and @sh3r4_hax
-
-Otherwise file an issue; we'll try.
-
