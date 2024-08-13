@@ -6,7 +6,7 @@ Depending on which operating system you’re using, install Neo4j, then download
 
 OS-specific instructions: [Windows](https://bloodhound.readthedocs.io/en/latest/installation/windows.html) | [macOS](https://bloodhound.readthedocs.io/en/latest/installation/osx.html) | [Linux](https://bloodhound.readthedocs.io/en/latest/installation/linux.html)
 
-#Collect Your First Dataset
+# Collect Your First Dataset
 
 BloodHound is a data analysis tool and needs data to be useful. There are two officially supported data collection tools for BloodHound: SharpHound and AzureHound. Download AzureHound and/or SharpHound to collect your first data set. From a domain-joined system in your target Active Directory environnment, collecting your first dataset is quite simple:
 
