@@ -1,5 +1,3 @@
-# Certify
-
 Certify is a C# tool to enumerate and abuse misconfigurations in Active Directory Certificate Services (AD CS).
 
 [@harmj0y](https://twitter.com/harmj0y) and [@tifkin_](https://twitter.com/tifkin_) are the primary authors of Certify and the the associated AD CS research ([blog](https://posts.specterops.io/certified-pre-owned-d95910965cd2) and [whitepaper](https://specterops.io/assets/resources/Certified_Pre-Owned.pdf)).
