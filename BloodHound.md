@@ -31,8 +31,7 @@ BloodHound can be installed on any system that supports Node.js and Neo4j. Hereâ
 ## Example Query
 One of the common queries used in BloodHound is finding all users that have administrative rights over computers:
 
-```cypher
-MATCH (u:User)-[:AdminTo]->(c:Computer) RETURN u.name, c.name```
+MATCH (u:User)-[:AdminTo]->(c:Computer) RETURN u.name, c.name
 
 
 # Downloads
