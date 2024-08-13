@@ -12,9 +12,10 @@ BloodHound is a data analysis tool and needs data to be useful. There are two of
 
 ## Sharphound
 C:\> SharpHound.exe
-Collecting your first data set with AzureHound:
+
 
 ## AzureHound
+Collecting your first data set with AzureHound:
 PS C:\> Import-Module Az
 PS C:\> Import-Module AzureADPreview
 PS C:\> Connect-AzureAD
