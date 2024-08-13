@@ -1,5 +1,3 @@
-# PSPKIAudit
-
 PowerShell toolkit for auditing Active Directory Certificate Services (AD CS).
 
 It is built on top of [PKISolution](http://pkisolutions.com/)'s [PSPKI](https://github.com/PKISolutions/PSPKI) toolkit (Microsoft Public License). This repo contains a newer version of PSPKI than what's available in the PSGallery (see the `PSPKI` directory). [Vadims Podans](https://github.com/Crypt32) (the creator of PSPKI) graciously provided this version as it contains patches for several bugs.
