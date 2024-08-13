@@ -56,3 +56,10 @@ The DB Password is the password for the neo4j database. The default password for
 Click “Login”, and the GUI will attempt to authenticate to neo4j with the information you provided.
 
 You can optionally click “Save Password” to automatically log in next time with the same info.
+
+# After successful authentication
+the BloodHound GUI will do three things:
+
+First, the GUI will perform a cypher query to ensure the graph schema has the appropriate indices and constraints. These operations prevent duplicate node creation and greatly speed up node lookup
+Second, the GUI will collect stats about the database and display those stats in the “Database Info” tab.
+Finally, the GUI will query for all users that belong to any Domain Admins group, then display those users and show how they belong to the Domain Admins group.
