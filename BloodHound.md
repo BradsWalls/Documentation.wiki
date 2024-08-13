@@ -3,6 +3,10 @@
 
 ## Install Instructions
 ### Windows
+#### Install Java
+1.
+2.
+3.
 ### Linux
 ### MacOS
 
