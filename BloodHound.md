@@ -1,2 +1,2 @@
 # Downloads
-#### [Downloads](https://github.com/BloodHoundAD/BloodHound/releases)
+#### Binary Downloads for Various Operating Systems at [Downloads](https://github.com/BloodHoundAD/BloodHound/releases)
