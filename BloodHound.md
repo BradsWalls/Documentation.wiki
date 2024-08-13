@@ -98,3 +98,6 @@ First, the GUI will perform a cypher query to ensure the graph schema has the ap
 Second, the GUI will collect stats about the database and display those stats in the “Database Info” tab.
 
 Finally, the GUI will query for all users that belong to any Domain Admins group, then display those users and show how they belong to the Domain Admins group.
+
+#Usage
+![GIF](https://bloodhound.readthedocs.io/en/latest/_images/right-click-edge-help.gif)
