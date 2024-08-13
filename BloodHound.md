@@ -31,4 +31,9 @@ Once complete, you’re ready to explore the data. Search for the Domain Users g
 
 Click the Pathfinding button (looks like a road) and search for Domain Admins in the box that drops below. See if there are any attack paths from Domain Users to Domain Admins.
 
-For a full tour of the BloodHound GUI and its data analysis capabilities, see the Data Analysis section.
+# The BloodHound GUI
+The BloodHound GUI is where the vast majority of your data analysis will happen. Our primary objectives in designing the BloodHound GUI are intuitive design and operational focus. In other words, we want you to get access to the data you need as easily and quickly as possible.
+
+# Authentication
+When you open the BloodHound GUI for the first time, you will see an authentication prompt:
+![BloodHound Auth](https://bloodhound.readthedocs.io/en/latest/_images/bloodhound-logon.png)
