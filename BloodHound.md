@@ -1,7 +1,7 @@
 # Downloads
 #### Binary Downloads for Various Operating Systems at [Downloads](https://github.com/BloodHoundAD/BloodHound/releases)
 
-#Data Collections
+# Data Collections
 ## Sharphound
 
 ## Azurehound
