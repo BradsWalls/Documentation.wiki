@@ -46,7 +46,7 @@ If you don't have access to an environment where you can get the data you can co
 * DBpassword: BloodHound
 
 
-Under normal circumstances:
+# Under normal circumstances:
 The “Database URL” is the IP address and port where your neo4j database is running, and should be formatted as bolt://ip:7687/
 
 The DB Username is the username for the neo4j database. The default username for a neo4j database is neo4j.
