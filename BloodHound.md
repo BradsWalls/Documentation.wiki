@@ -110,3 +110,12 @@ As much of the screen real estate as possible is dedicated to the graph renderin
 * **Mark Group as Owned:** This will internally set the node as owned in the neo4j database, which you can then use in conjunction with other queries such as “Shortest paths to here from Owned”
 * **Mark/Unmark Group as High Value:** Some nodes are marked as “high value” by default, such as the domain admins group and enterprise admin group. This can then be used with other queries such as “shortest paths to high value assets”
 * **Delete Node:** Deletes the node from the neo4j database
+
+You can also right click edges, then click “help” to see information about any particular attack primitive
+
+# Search Bar
+In the top left of the GUI is the search bar. Start typing the name of a node, and the GUI will automatically recommend nodes that match what you’ve typed so far. Click one of the suggestions, and the GUI will render that node
+
+You can also constrain your search to particular node types by prepending your search with the appropriate node label. For example, you can search for just groups with the word “Admin” in them with this search
+
+```group:Admin
