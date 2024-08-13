@@ -28,6 +28,8 @@ BloodHound can be installed on any system that supports Node.js and Neo4j. Hereâ
 3. **Run SharpHound**: Use SharpHound to collect data from your Active Directory environment.
 4. **Analyze Data**: Import the collected data into BloodHound and start analyzing.
 
+OS-specific instructions: [Windows](https://bloodhound.readthedocs.io/en/latest/installation/windows.html) | [macOS](https://bloodhound.readthedocs.io/en/latest/installation/osx.html) | [Linux](https://bloodhound.readthedocs.io/en/latest/installation/linux.html)
+
 ## Example Query
 One of the common queries used in BloodHound is finding all users that have administrative rights over computers:
 
@@ -36,11 +38,6 @@ MATCH (u:User)-[:AdminTo]->(c:Computer) RETURN u.name, c.name
 
 # Downloads
 #### Binary Downloads for Various Operating Systems at [Downloads](https://github.com/BloodHoundAD/BloodHound/releases)
-
-# Install
-Depending on which operating system youâ€™re using, install Neo4j, then download the BloodHound GUI. You can also build the BloodHound GUI from source.
-
-OS-specific instructions: [Windows](https://bloodhound.readthedocs.io/en/latest/installation/windows.html) | [macOS](https://bloodhound.readthedocs.io/en/latest/installation/osx.html) | [Linux](https://bloodhound.readthedocs.io/en/latest/installation/linux.html)
 
 # Collect Your First Dataset
 
